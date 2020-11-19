@@ -18,7 +18,7 @@ List<node_info> shortestPath(int src, int dest) - returns the the shortest path 
 boolean save(String file) - Saves this weighted (undirected) graph to the given file name
                             return true iff the file was successfully saved
 
-boolean load(String file) -
+boolean load(String file) -  This method load a graph to this graph algorithm
 
 HashMap<Integer, node_info> dijkstra(node_info node) - It goes over each vertex in the graph start with start node
                                                        and changes the tag's neighbors to the tag to be the shortest distance
