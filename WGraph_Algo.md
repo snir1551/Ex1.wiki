@@ -20,4 +20,9 @@ boolean save(String file) - Saves this weighted (undirected) graph to the given 
 
 boolean load(String file) -
 
-HashMap<Integer, node_info> dijkstra(node_info node) - 
+HashMap<Integer, node_info> dijkstra(node_info node) - It goes over each vertex in the graph start with start node
+                                                       and changes the tag's neighbors to the tag to be the shortest distance
+                                                       and after finishing working on the vertex it paints it black 
+                                                       and goes over all the vertices like this
+                                                       return HashMap<Integer, node_info> that contains the father path
+
