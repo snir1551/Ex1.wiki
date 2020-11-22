@@ -13,7 +13,7 @@ graph.addNode(2);
 graph.addNode(5);
 graph.connect(1,5,7);
 
-<img src="https://github.com/snir1551/Ex1_OOP/blob/master/src/ex1/pictures/graph1.png"  width="250"> 
+<img src="https://github.com/snir1551/Ex1_OOP/blob/master/pictures/dijkstra1.png"  width="250">
 
 weighted_graph_algorithms graph_algo = new WGraph_Algo(graph);
 graph_algo.save(filename);
